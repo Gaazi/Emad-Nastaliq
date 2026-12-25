@@ -1,17 +1,19 @@
+/* Emad Nastaliq — Web Font Stylesheet */
 @font-face {
   font-family: "Emad-Nastaliq";
-  src: url(https://cdn.jsdelivr.net/npm/Emad-Nastaliq/fonts/Emad-Nastaliq.woff2) format('woff2'),
-       url(https://unpkg.com/Emad-Nastaliq/fonts/Emad-Nastaliq.woff2) format('woff2');
-}
-  /* CSS Aplly */
-body {
-    font-family: "Emad-Nastaliq";
-}
-.post-title {
-  font-family: "Emad-Nastaliq", "JameelNooriNastaliq", "Mehr", "Nafees", "UrduKhushKhatiBook", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri";
+  src:
+       url('https://cdn.jsdelivr.net/npm/emad-nastaliq/fonts/Emad-Nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Emad-Nastaliq@main/fonts/Emad-Nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-.post-body {
-      font-family: "Emad-Nastaliq", "JameelNooriNastaliq", "Mehr", "Nafees", "UrduKhushKhatiBook", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri";
-}   
-
+/* Recommended RTL starter classes */
+.urdu-text,
+.rtl-text {
+  font-family: "Emad-Nastaliq", "Mehr", "Noto Nastaliq Urdu", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.2;
+}
